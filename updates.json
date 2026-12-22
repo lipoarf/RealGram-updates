@@ -1,6 +1,24 @@
 {
   "releases": [
     {
+      "number": 8,
+      "version": "1.6",
+      "date": "22.12.2026",
+      "title": "Настроение и группы людей",
+      "items": [
+        {
+          "icon": "face.smiling",
+          "title": "Настроение автоответа",
+          "text": "Обычное, тёплое, весёлое, «мне некогда», «поссорились» или своё. Выбирается для каждого чата: профиль ▸ «…» ▸ «ИИ-автоответ»."
+        },
+        {
+          "icon": "person.3.fill",
+          "title": "Группы людей",
+          "text": "С друзьями свободно, по работе на «вы». Задайте манеру группе, и ИИ будет так писать всем, кто в ней."
+        }
+      ]
+    },
+    {
       "number": 7,
       "version": "1.5",
       "date": "22.12.2026",
@@ -228,8 +246,8 @@
     }
   ],
   "package": {
-    "number": 7,
-    "url": "https://github.com/lipoarf/RealGram-updates/releases/download/v1.5/RealGram-1.5.ipa",
-    "size": 89880297
+    "number": 8,
+    "url": "https://github.com/lipoarf/RealGram-updates/releases/download/v1.6/RealGram-1.6.ipa",
+    "size": 89914563
   }
 }
