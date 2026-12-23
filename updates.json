@@ -314,6 +314,29 @@
   "windows": {
     "releases": [
       {
+        "number": 11,
+        "version": "1.9",
+        "date": "24.12.2026",
+        "title": "Островки",
+        "items": [
+          {
+            "icon": "sparkles",
+            "title": "Интерфейс как на iPhone",
+            "text": "Список чатов, чат, папки и профиль стали отдельными панелями с мягкими углами. Шапка, закреплённые сообщения и поле ввода висят над обоями, а сообщения плавно уходят под них."
+          },
+          {
+            "icon": "wand",
+            "title": "Цвет окна под вашу тему",
+            "text": "Рамка окна и папки подстраиваются под любую тему. Выключить островки можно в настройках: RealGram ▸ Внешний вид."
+          },
+          {
+            "icon": "shield",
+            "title": "Исправлено",
+            "text": "Под «Итогами года» больше не чернеет список чатов."
+          }
+        ]
+      },
+      {
         "number": 10,
         "version": "1.8",
         "date": "23.12.2026",
@@ -373,10 +396,10 @@
       }
     ],
     "package": {
-      "number": 10,
-      "url": "https://github.com/lipoarf/RealGram-updates/releases/download/windows-v1.8/RealGram-1.8-Windows.zip",
-      "size": 98788862,
-      "sha256": "eec136322c1559352a0e1243fba412fe1d4c30d4f19d734ffc51d47e39158179"
+      "number": 11,
+      "url": "https://github.com/lipoarf/RealGram-updates/releases/download/windows-v1.9/RealGram-1.9-Windows.zip",
+      "size": 98832156,
+      "sha256": "c3132ee3cc9759455de7ce344c91709dfea2c4ec03dc77079f598ae6da4c2fa0"
     }
   }
 }
