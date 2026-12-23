@@ -315,7 +315,7 @@
     "releases": [
       {
         "number": 11,
-        "version": "1.9",
+        "version": "1.9.1",
         "date": "24.12.2026",
         "title": "Островки",
         "items": [
@@ -397,7 +397,7 @@
     ],
     "package": {
       "number": 11,
-      "url": "https://github.com/lipoarf/RealGram-updates/releases/download/windows-v1.9/RealGram-1.9-Windows.zip",
+      "url": "https://github.com/lipoarf/RealGram-updates/releases/download/windows-v1.9.1/RealGram-1.9.1-Windows.zip",
       "size": 98832156,
       "sha256": "c3132ee3cc9759455de7ce344c91709dfea2c4ec03dc77079f598ae6da4c2fa0"
     }
